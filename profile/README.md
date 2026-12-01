@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  <b>Physical AI infrastructure.</b><br />
-  Robot arms you can text, talk to, or teach by hand, and the open hardware and software around them.
+  <b>Physical AI hardware and software infrastructure.</b><br />
 </p>
 
 <p align="center">
