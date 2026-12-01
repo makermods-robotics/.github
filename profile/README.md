@@ -30,7 +30,7 @@
 | **MakerMods Lab** | One browser tab for policy development: calibrate, teleoperate, record, train, deploy and evaluate. |
 | **MakerMods Playground** | Give an arm a task in plain language and run Dream-1 by Dream Labs, in the simulator or on your own arm. |
 
-## Who builds on our arms
+## Some of our customers
 
 <p align="center"><sub><b>FRONTIER AI LABS</b></sub></p>
 <p align="center">
